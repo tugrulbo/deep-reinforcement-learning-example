@@ -1,0 +1,64 @@
+site_name: DRL Routing Simulation
+docs_dir: docs
+
+theme:
+  name: material
+  palette:
+    - scheme: default
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - scheme: slate
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - toc.integrate
+    - navigation.top
+    - search.suggest
+    - search.highlight
+    - content.tabs.link
+    - content.code.annotation
+    - content.code.copy
+    - navigation.tracking
+
+extra:
+  alternate:
+    - name: English
+      link: /en/     
+      lang: en
+    - name: Türkçe
+      link: /tr/
+      lang: tr
+
+plugins:
+  - search
+  - i18n:
+      docs_structure: folder
+      languages:
+        - locale: en
+          name: English
+          default: true
+          build: true
+        - locale: tr
+          name: Türkçe
+          build: true
+   
+      nav_translations:
+        tr:
+          Home: Ana Sayfa
+          Project Architecture: Proje Mimarisi
+          Configuration & Parameters: Yapılandırma & Parametreler
+          Core Components: Ana Bileşenler
+          Usage Guide: Kullanım Kılavuzu
+          Algorithm: Algoritma
+
+nav:
+  - Home: index.md
+  - Project Architecture: architecture.md
+  - Configuration & Parameters: settings.md
+  - Core Components: components.md
+  - Usage Guide: usage.md
+  - Algorithm: algorithm.md

@@ -1,0 +1,12 @@
+# PyTorch (CPU version - change if you have a CUDA-enabled GPU)
+torch
+# For numerical operations
+numpy
+# For pretty printing the execution log
+tabulate
+# For progress bars
+tqdm
+# For graph creation and visualization
+networkx
+matplotlib
+python-i18n
